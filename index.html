@@ -23,7 +23,7 @@ function beginMusic(){
   if(musicContext){musicContext.resume().catch(()=>{});return;}
   musicContext=new AC();
   musicMaster=musicContext.createGain();
-  musicMaster.gain.value=0.17;
+  musicMaster.gain.value=0.30;
   const highpass=musicContext.createBiquadFilter();
   highpass.type='highpass';highpass.frequency.value=520;highpass.Q.value=0.7;
   musicMaster.connect(highpass);highpass.connect(musicContext.destination);
